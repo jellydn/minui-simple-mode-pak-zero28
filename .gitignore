@@ -5,3 +5,5 @@ res/fonts/*
 !res/fonts/.gitkeep
 
 !bin/on-boot
+!bin/zero28
+!bin/zero28/*
