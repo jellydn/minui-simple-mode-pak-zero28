@@ -16,8 +16,8 @@ jobs:
         run: make clean build release
       - uses: actions/upload-artifact@v7
         with:
-          name: Simple.Mode.pak.zip
-          path: dist/Simple.Mode.pak.zip
+          name: Simple Mode.pak.zip
+          path: dist/Simple Mode.pak.zip
           retention-days: 1
       - name: Post Beta link
         env:
